@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 44" width="560" height="44" role="img" aria-label="cat about.txt">
+<defs><clipPath id="c"><rect x="18" y="0" height="44" width="0"><animate attributeName="width" values="176;187;198;209;220;231;242;253;264;275;286;297;308;319;319" keyTimes="0.0;0.0143;0.0285;0.0428;0.057;0.0713;0.0855;0.0998;0.1141;0.1283;0.1426;0.1568;0.1711;0.1853;1" calcMode="discrete" dur="4.91s" repeatCount="indefinite"/></rect></clipPath></defs>
+<rect x="1" y="1" width="558" height="42" rx="8" fill="#000000" stroke="#00FF41" stroke-opacity="0.55"/>
+<g clip-path="url(#c)"><text x="18" y="28" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="18" textLength="319" lengthAdjust="spacingAndGlyphs" fill="#00FF41">santosh@byte<tspan fill="#FFFFFF">:~$ </tspan><tspan fill="#00FF41" font-weight="700">cat about.txt</tspan></text></g>
+<rect x="18" y="12" width="10" height="20" fill="#00FF41"><animate attributeName="x" values="194;205;216;227;238;249;260;271;282;293;304;315;326;337;337" keyTimes="0.0;0.0143;0.0285;0.0428;0.057;0.0713;0.0855;0.0998;0.1141;0.1283;0.1426;0.1568;0.1711;0.1853;1" calcMode="discrete" dur="4.91s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" calcMode="discrete" dur="0.9s" repeatCount="indefinite"/></rect>
+</svg>

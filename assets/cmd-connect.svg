@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 44" width="560" height="44" role="img" aria-label="ping santosh">
+<defs><clipPath id="c"><rect x="18" y="0" height="44" width="0"><animate attributeName="width" values="176;187;198;209;220;231;242;253;264;275;286;297;308;308" keyTimes="0.0;0.0145;0.0289;0.0434;0.0579;0.0723;0.0868;0.1012;0.1157;0.1302;0.1446;0.1591;0.1736;1" calcMode="discrete" dur="4.84s" repeatCount="indefinite"/></rect></clipPath></defs>
+<rect x="1" y="1" width="558" height="42" rx="8" fill="#000000" stroke="#00FF41" stroke-opacity="0.55"/>
+<g clip-path="url(#c)"><text x="18" y="28" font-family="'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="18" textLength="308" lengthAdjust="spacingAndGlyphs" fill="#00FF41">santosh@byte<tspan fill="#FFFFFF">:~$ </tspan><tspan fill="#00FF41" font-weight="700">ping santosh</tspan></text></g>
+<rect x="18" y="12" width="10" height="20" fill="#00FF41"><animate attributeName="x" values="194;205;216;227;238;249;260;271;282;293;304;315;326;326" keyTimes="0.0;0.0145;0.0289;0.0434;0.0579;0.0723;0.0868;0.1012;0.1157;0.1302;0.1446;0.1591;0.1736;1" calcMode="discrete" dur="4.84s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" calcMode="discrete" dur="0.9s" repeatCount="indefinite"/></rect>
+</svg>
